@@ -53,12 +53,12 @@ p6df::modules::java::home::symlinks() {
 p6df::modules::java::external::brews() {
 
   local v
-  for v in 8 11 17 21; do
+  for v in 8 11 17 21 25; do
     p6df::core::homebrew::cli::brew::install temurin@${v} --cask
     jenv add /Library/Java/JavaVirtualMachines/temurin-${v}.jdk/Contents/Home
   done
   p6df::core::homebrew::cli::brew::install temurin --cask
-  jenv add /Library/Java/JavaVirtualMachines/temurin-24.jdk/Contents/Home
+  jenv add /Library/Java/JavaVirtualMachines/temurin-27.jdk/Contents/Home
 
   p6df::core::homebrew::cli::brew::install maven
   # p6df::core::homebrew::cli::brew::install maven-completion
